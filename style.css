@@ -4,7 +4,7 @@ body{
     display: flex;
     justify-content: center;
     align-items: center;
-    height: 100vh;
+    min-height: 100vh;
     margin: 0;
 }
 
@@ -14,6 +14,7 @@ body{
     border-radius: 10px;
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
     line-height: 1.5;
+    width: 350px;
 }
 
 .display {
@@ -23,14 +24,64 @@ body{
     margin-bottom: 10px;
     text-align: right;
     font-size: 1.5em;
+    width: 100%;
+    box-sizing: border-box;
+    border: none;
 }
 
 .buttons {
-    color: white;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+.buttons button {
+    padding: 15px 0;
     border: none;
-    padding: 15px 20px;
-    margin: 5px;
     border-radius: 5px;
+    background-color: #2563eb;
+    color: white;
+    font-size: 22px;
     cursor: pointer;
-    font-size: 34px;
+}
+
+.buttons button:hover {
+    background-color: #1d4ed8;
+}
+
+.buttons button:active {
+    transform: scale(0.96);
+}
+
+.buttons button.operator {
+    background-color: #f59e0b;
+}
+
+.buttons button.operator:hover {
+    background-color: #d97706;
+}
+
+.buttons button.operator:active {
+    transform: scale(0.96);
+}
+
+.buttons button.equal {
+    background-color: #10b981;
+     grid-column: span 2;
+}
+
+.buttons button.equal:hover {
+    background-color: #059669;
+}
+
+.buttons button.equal:active {
+    transform: scale(0.96);
+}
+
+.buttons button.back{
+    grid-column: span 2;
+}
+
+.buttons button.symbol {
+    grid-column: span 4;
 }
